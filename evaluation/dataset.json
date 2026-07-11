@@ -1,0 +1,10 @@
+[
+  {
+    "question": "What is the objective of the Hospital Management System?",
+    "ground_truth": "The Hospital Management System aims to automate hospital operations, improve patient care, maintain medical records, simplify scheduling, manage billing, and generate reports."
+  },
+  {
+    "question": "What are the functional requirements?",
+    "ground_truth": "Patient registration, appointment booking, doctor scheduling, prescription management, laboratory management, billing, and reporting."
+  }
+]

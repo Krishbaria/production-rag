@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-qdrant
+qdrant-client
+sentence-transformers
+pypdf
+python-dotenv
+openai
+rank-bm25
